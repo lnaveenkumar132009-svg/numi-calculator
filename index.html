@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b6a395">
+  <title>NUMI — a little lovely calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topline">
+      <a class="brand" href="#" aria-label="NUMI home"><span class="brand-mark">✳</span> numi</a>
+      <span class="edition">A LITTLE DESK COMPANION <span>♡</span></span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">THE EVERYDAY MATH MACHINE</p>
+      <h1 id="page-title">Numbers, but make<br><em>them lovely.</em></h1>
+      <p class="intro-copy">A tiny pocket of calm for all your little calculations.</p>
+    </section>
+
+    <section class="workspace" aria-label="Calculator">
+      <div class="desk-note note-left"><span>✿</span><br>take it<br>one digit<br>at a time</div>
+      <div class="calculator">
+        <div class="calc-top">
+          <div class="calc-brand"><span class="tiny-flower">✿</span> numi <span class="model">/ 01</span></div>
+          <div class="calc-status"><span class="status-dot"></span> READY</div>
+        </div>
+
+        <div class="display-wrap">
+          <div class="display-meta"><span id="expression">READY WHEN YOU ARE</span><span class="memory-indicator" id="memory-indicator">M</span></div>
+          <output class="display" id="display" aria-live="polite">0</output>
+          <div class="display-bottom"><span>LCD · SOLAR SERIES</span><span id="display-hint">HELLO, YOU ♡</span></div>
+        </div>
+
+        <div class="keypad" id="keypad">
+          <button class="key key-memory" data-action="memory-clear" aria-label="Memory clear">MC</button>
+          <button class="key key-memory" data-action="memory-recall" aria-label="Memory recall">MR</button>
+          <button class="key key-memory" data-action="memory-minus" aria-label="Memory subtract">M−</button>
+          <button class="key key-memory" data-action="memory-plus" aria-label="Memory add">M+</button>
+          <button class="key key-memory" data-action="sqrt" aria-label="Square root">√</button>
+
+          <button class="key key-utility" data-action="percent">%</button>
+          <button class="key key-utility" data-action="sign">+/−</button>
+          <button class="key key-utility" data-action="backspace" aria-label="Delete last digit">←</button>
+          <button class="key key-clear" data-action="clear-entry">CE</button>
+          <button class="key key-clear" data-action="clear">AC</button>
+
+          <button class="key key-number" data-number="7">7</button>
+          <button class="key key-number" data-number="8">8</button>
+          <button class="key key-number" data-number="9">9</button>
+          <button class="key key-operator" data-operator="÷">÷</button>
+          <button class="key key-number" data-number="4">4</button>
+          <button class="key key-number" data-number="5">5</button>
+          <button class="key key-number" data-number="6">6</button>
+          <button class="key key-operator" data-operator="×">×</button>
+          <button class="key key-number" data-number="1">1</button>
+          <button class="key key-number" data-number="2">2</button>
+          <button class="key key-number" data-number="3">3</button>
+          <button class="key key-operator" data-operator="−">−</button>
+          <button class="key key-number key-zero" data-number="0">0</button>
+          <button class="key key-number" data-action="double-zero">00</button>
+          <button class="key key-number" data-action="decimal">.</button>
+          <button class="key key-equals" data-action="equals">=</button>
+          <button class="key key-operator key-plus" data-operator="+">+</button>
+        </div>
+        <div class="calc-foot"><span>MADE FOR THE LITTLE THINGS</span><span>✧  SOLAR POWERED  ✧</span></div>
+      </div>
+      <div class="desk-note note-right"><span>✧</span><br>good things<br>add up</div>
+    </section>
+
+    <section class="below">
+      <div class="history-card">
+        <div class="section-heading"><div><p class="eyebrow">YOUR LITTLE PAPER TRAIL</p><h2>Recent sums</h2></div><button id="clear-history" class="text-button" type="button">clear list ↗</button></div>
+        <ul id="history-list" class="history-list"><li class="empty-history">Your calculations will find a home here.</li></ul>
+      </div>
+      <p class="signoff">A small reminder: you’re doing just fine. <span>♡</span></p>
+    </section>
+    <footer><span>NUMI © 2026</span><span>DESIGNED FOR CURIOUS MINDS & CALM MOMENTS</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
